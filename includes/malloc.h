@@ -22,6 +22,7 @@
 
 FT_API void free(void* ptr);
 FT_API void* malloc(size_t size);
+FT_API void* calloc(size_t nmemb, size_t size);
 FT_API void* realloc(void* ptr, size_t size);
 FT_API void show_alloc_mem();
 
